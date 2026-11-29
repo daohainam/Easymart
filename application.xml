@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<Application>
+    <Entry>Easymart</Entry>
+    <Name>
+        <English>Easymart</English>
+        <eng-GB>Easymart</eng-GB>
+    </Name>
+    <Vendor>Dao Hai Nam</Vendor>
+    <Description/>
+    <Icons>
+        <MainMenu>Easymart.png<Type1>Easymart.png</Type1>
+            <Type2/>
+        </MainMenu>
+        <Setting/>
+        <Ticker/>
+        <QuickPanel/>
+        <LaunchImage>Splash.png<Type1>Splash.png</Type1>
+            <Type2/>
+        </LaunchImage>
+    </Icons>
+    <AutoScaling>
+        <Enabled>false</Enabled>
+    </AutoScaling>
+</Application>
